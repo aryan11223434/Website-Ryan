@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me - Abel</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Simple icons from Font Awesome (free) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <style>
+        .about-grid {
+            display: grid;
+            grid-template-columns: 220px 1fr;
+            gap: 3rem;
+            align-items: start;
+            margin-top: 2rem;
+        }
+        .profile-img {
+            width: 220px;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 6px solid #3498db;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+        .info-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.2rem;
+            font-size: 1.1rem;
+        }
+        .info-item i {
+            color: #3498db;
+            width: 30px;
+            font-size: 1.3rem;
+        }
+        @media (max-width: 768px) {
+            .about-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            .profile-img {
+                margin: 0 auto;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Abel</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="academics.html">Academics</a></li>
+                <li><a href="about.html">About Me</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>About Me</h2>
+
+            <div class="about-grid">
+                <!-- Replace the src with your own photo later -->
+                <img src="https://via.placeholder.com/400" alt="Abel" class="profile-img">
+
+                <div>
+                    <p>My name is <strong>Abel</strong>, born on <strong>February 19</strong>.</p>
+
+                    <p>I am an active member of my high school’s marching band, performing at football games, competitions, and community events throughout the season. In the spring, I compete in track & field, continually working to improve my personal records and contribute to the team’s success.</p>
+
+                    <p>Currently, I am employed part-time at <strong>Giant Eagle</strong>. This role has strengthened my skills in customer service, time management, and collaboration in a fast-paced environment.</p>
+
+                    <p>I am a dedicated student-athlete and musician who values discipline, teamwork, and personal growth. I enjoy challenging myself both inside and outside the classroom while balancing academics, extracurricular activities, and work responsibilities.</p>
+
+                    <div style="margin-top: 2.5rem;">
+                        <div class="info-item"><i class="fas fa-calendar-alt"></i> <span>Born February 19</span></div>
+                        <div class="info-item"><i class="fas fa-music"></i> <span>Marching Band Member</span></div>
+                        <div class="info-item"><i class="fas fa-running"></i> <span>Track & Field Athlete</span></div>
+                        <div class="info-item"><i class="fas fa-briefcase"></i> <span>Part-time at Giant Eagle</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <p style="margin-top: 3rem; font-style: italic; color: #555;">
+                Thank you for taking the time to learn about me. Feel free to explore the other sections of this site.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Abel. All rights reserved.</p>
+    </footer>
+</body>
+</html>
